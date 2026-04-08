@@ -1,0 +1,1216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Drive Hours 94 — Auto-école Premium à Alfortville · Permis B en accéléré</title>
+  <meta name="description" content="Auto-école 5★ à Alfortville (94140). Permis B, conduite accompagnée, code en ligne. 92% de réussite. Réservez votre première heure de conduite.">
+  <meta name="theme-color" content="#050505">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Drive Hours 94 — Auto-école d'élite à Alfortville">
+  <meta property="og:description" content="L'auto-école la mieux notée d'Alfortville. 5,0★ Google · 92% de réussite au permis B.">
+  <meta property="og:type" content="website">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Geist:wght@100..900&family=Geist+Mono:wght@400..600&display=swap" rel="stylesheet">
+
+  <!-- Phosphor Icons (ultra-light, premium) -->
+  <script src="https://unpkg.com/@phosphor-icons/web@2.1.1"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            orange: {
+              50: '#fff5eb',
+              100: '#ffe4cc',
+              200: '#ffc999',
+              300: '#ffa866',
+              400: '#ff8534',
+              500: '#ff6b00',
+              600: '#e05a00',
+              700: '#b34800',
+              800: '#7a3000',
+              900: '#3d1800',
+            },
+            ink: {
+              950: '#050505',
+              900: '#0a0a0a',
+              800: '#111111',
+              700: '#1a1a1a',
+              600: '#262626',
+            }
+          },
+          fontFamily: {
+            sans: ['Geist', 'system-ui', 'sans-serif'],
+            display: ['Bricolage Grotesque', 'sans-serif'],
+            mono: ['Geist Mono', 'monospace'],
+          },
+          letterSpacing: {
+            'tightest': '-0.06em',
+            'mega': '-0.08em',
+          },
+          animation: {
+            'marquee': 'marquee 40s linear infinite',
+            'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+          },
+          keyframes: {
+            marquee: {
+              '0%': { transform: 'translateX(0)' },
+              '100%': { transform: 'translateX(-50%)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: #050505;
+      color: #fff;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    .font-display { font-family: 'Bricolage Grotesque', sans-serif; }
+    .font-mono { font-family: 'Geist Mono', monospace; }
+
+    /* Film grain noise — fixed overlay */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 50;
+      opacity: 0.06;
+      mix-blend-mode: overlay;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+    }
+
+    /* Premium spring transition */
+    .spring {
+      transition: all 700ms cubic-bezier(0.32, 0.72, 0, 1);
+    }
+    .spring-slow {
+      transition: all 1000ms cubic-bezier(0.32, 0.72, 0, 1);
+    }
+
+    /* Reveal on scroll */
+    .reveal {
+      opacity: 0;
+      transform: translateY(48px);
+      filter: blur(8px);
+      transition: opacity 1100ms cubic-bezier(0.16, 1, 0.3, 1),
+                  transform 1100ms cubic-bezier(0.16, 1, 0.3, 1),
+                  filter 1100ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+
+    /* Orange aurora background */
+    .aurora {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .aurora::before {
+      content: '';
+      position: absolute;
+      top: -20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 130%;
+      height: 130%;
+      background: radial-gradient(ellipse 60% 50% at 50% 30%, rgba(255, 107, 0, 0.35) 0%, rgba(255, 107, 0, 0.08) 30%, transparent 60%);
+      filter: blur(40px);
+    }
+    .aurora::after {
+      content: '';
+      position: absolute;
+      top: 40%;
+      right: -10%;
+      width: 60%;
+      height: 60%;
+      background: radial-gradient(circle, rgba(255, 133, 52, 0.18) 0%, transparent 70%);
+      filter: blur(60px);
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar { width: 10px; }
+    ::-webkit-scrollbar-track { background: #050505; }
+    ::-webkit-scrollbar-thumb { background: #ff6b00; border-radius: 8px; border: 2px solid #050505; }
+    ::-webkit-scrollbar-thumb:hover { background: #ff8534; }
+
+    /* Selection */
+    ::selection { background: #ff6b00; color: #050505; }
+
+    /* Hairline border */
+    .hairline { border: 1px solid rgba(255, 255, 255, 0.08); }
+    .hairline-orange { border: 1px solid rgba(255, 107, 0, 0.25); }
+
+    /* Inset highlight */
+    .inset-highlight {
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.08),
+                  inset 0 -1px 1px rgba(0, 0, 0, 0.4);
+    }
+
+    /* Marquee */
+    .marquee-track { display: flex; width: max-content; }
+
+    /* Hide scrollbar on specific elements */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Magnetic button - slight scale on click */
+    .magnetic:active { transform: scale(0.97); }
+
+    /* Grid pattern */
+    .grid-pattern {
+      background-image:
+        linear-gradient(rgba(255,255,255,0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.03) 1px, transparent 1px);
+      background-size: 80px 80px;
+    }
+
+    /* Number ticker */
+    .ticker {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* Mobile menu transition */
+    #mobile-menu {
+      clip-path: circle(0% at calc(100% - 40px) 40px);
+      transition: clip-path 800ms cubic-bezier(0.86, 0, 0.07, 1);
+    }
+    #mobile-menu.open {
+      clip-path: circle(150% at calc(100% - 40px) 40px);
+    }
+    #mobile-menu .menu-item {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 600ms cubic-bezier(0.32, 0.72, 0, 1),
+                  transform 600ms cubic-bezier(0.32, 0.72, 0, 1);
+    }
+    #mobile-menu.open .menu-item {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    #mobile-menu.open .menu-item:nth-child(1) { transition-delay: 200ms; }
+    #mobile-menu.open .menu-item:nth-child(2) { transition-delay: 280ms; }
+    #mobile-menu.open .menu-item:nth-child(3) { transition-delay: 360ms; }
+    #mobile-menu.open .menu-item:nth-child(4) { transition-delay: 440ms; }
+    #mobile-menu.open .menu-item:nth-child(5) { transition-delay: 520ms; }
+    #mobile-menu.open .menu-item:nth-child(6) { transition-delay: 600ms; }
+
+    /* Hamburger morph */
+    .hamburger-line {
+      transition: all 400ms cubic-bezier(0.86, 0, 0.07, 1);
+    }
+    .hamburger.active .hamburger-line:nth-child(1) {
+      transform: translateY(7px) rotate(45deg);
+    }
+    .hamburger.active .hamburger-line:nth-child(2) {
+      opacity: 0;
+      transform: scaleX(0);
+    }
+    .hamburger.active .hamburger-line:nth-child(3) {
+      transform: translateY(-7px) rotate(-45deg);
+    }
+
+    /* Disable hover scale on touch devices */
+    @media (hover: none) {
+      .hover-scale:hover { transform: none !important; }
+    }
+
+    /* Reduce motion for users who prefer it */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-ink-950 text-white">
+  <div class="noise-overlay"></div>
+
+  <!-- ============================================ -->
+  <!-- FLOATING NAV -->
+  <!-- ============================================ -->
+  <nav class="fixed top-4 sm:top-6 left-1/2 -translate-x-1/2 z-40 w-[calc(100%-2rem)] sm:w-auto max-w-5xl">
+    <!-- Outer shell (double bezel) -->
+    <div class="bg-white/[0.03] hairline rounded-full p-1.5 backdrop-blur-2xl inset-highlight">
+      <!-- Inner core -->
+      <div class="bg-ink-900/80 backdrop-blur-xl rounded-full px-2 py-2 flex items-center gap-1 sm:gap-2">
+        <a href="#" class="flex items-center gap-2 px-4 py-2 text-white">
+          <div class="w-7 h-7 rounded-full bg-orange-500 flex items-center justify-center">
+            <i class="ph ph-steering-wheel text-ink-950 text-lg"></i>
+          </div>
+          <span class="font-display font-bold text-sm tracking-tight hidden sm:inline">Drive Hours <span class="text-orange-500">94</span></span>
+        </a>
+
+        <div class="hidden lg:flex items-center gap-1 mx-2">
+          <a href="#services" class="px-4 py-2 text-sm text-white/70 hover:text-white spring rounded-full hover:bg-white/5">Forfaits</a>
+          <a href="#stats" class="px-4 py-2 text-sm text-white/70 hover:text-white spring rounded-full hover:bg-white/5">Réussite</a>
+          <a href="#avis" class="px-4 py-2 text-sm text-white/70 hover:text-white spring rounded-full hover:bg-white/5">Avis</a>
+          <a href="#contact" class="px-4 py-2 text-sm text-white/70 hover:text-white spring rounded-full hover:bg-white/5">Contact</a>
+        </div>
+
+        <a href="tel:0153662287" class="hidden md:flex items-center gap-2 ml-1 pl-4 pr-2 py-2 bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-full font-medium text-sm spring magnetic group">
+          <span class="font-mono">01 53 66 22 87</span>
+          <span class="w-7 h-7 rounded-full bg-ink-950/15 flex items-center justify-center group-hover:translate-x-0.5 group-hover:-translate-y-px spring">
+            <i class="ph ph-phone-call text-ink-950 text-sm"></i>
+          </span>
+        </a>
+
+        <button id="hamburger" class="hamburger lg:hidden ml-auto w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 spring flex flex-col items-center justify-center gap-1.5" aria-label="Menu">
+          <span class="hamburger-line block w-5 h-px bg-white"></span>
+          <span class="hamburger-line block w-5 h-px bg-white"></span>
+          <span class="hamburger-line block w-5 h-px bg-white"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ============================================ -->
+  <!-- MOBILE MENU OVERLAY -->
+  <!-- ============================================ -->
+  <div id="mobile-menu" class="fixed inset-0 z-30 bg-ink-950/95 backdrop-blur-3xl lg:hidden">
+    <div class="aurora opacity-50"></div>
+    <div class="relative h-full flex flex-col items-center justify-center gap-8 px-6">
+      <a href="#services" class="menu-item font-display text-5xl sm:text-6xl font-bold tracking-tightest hover:text-orange-500 spring">Forfaits</a>
+      <a href="#stats" class="menu-item font-display text-5xl sm:text-6xl font-bold tracking-tightest hover:text-orange-500 spring">Réussite</a>
+      <a href="#avis" class="menu-item font-display text-5xl sm:text-6xl font-bold tracking-tightest hover:text-orange-500 spring">Avis</a>
+      <a href="#contact" class="menu-item font-display text-5xl sm:text-6xl font-bold tracking-tightest hover:text-orange-500 spring">Contact</a>
+      <a href="tel:0153662287" class="menu-item mt-8 inline-flex items-center gap-3 px-8 py-4 bg-orange-500 text-ink-950 rounded-full font-mono font-medium text-lg">
+        <i class="ph-bold ph-phone-call"></i>
+        01 53 66 22 87
+      </a>
+      <p class="menu-item text-white/50 text-sm font-mono">29 rue Étienne Dolet · 94140 Alfortville</p>
+    </div>
+  </div>
+
+  <!-- ============================================ -->
+  <!-- HERO -->
+  <!-- ============================================ -->
+  <section class="relative min-h-[100dvh] flex items-center justify-center overflow-hidden pt-32 pb-16 px-4 sm:px-6">
+    <div class="aurora"></div>
+    <div class="absolute inset-0 grid-pattern opacity-40"></div>
+
+    <!-- Floating glass orbs -->
+    <div class="absolute top-1/4 -left-20 w-72 h-72 rounded-full bg-orange-500/20 blur-3xl animate-pulse-slow"></div>
+    <div class="absolute bottom-1/4 -right-20 w-96 h-96 rounded-full bg-orange-600/15 blur-3xl animate-pulse-slow" style="animation-delay: 2s;"></div>
+
+    <div class="relative max-w-7xl mx-auto text-center">
+
+      <!-- Eyebrow tag -->
+      <div class="reveal inline-flex items-center gap-2 px-4 py-1.5 mb-8 rounded-full bg-white/[0.04] hairline backdrop-blur-xl">
+        <span class="relative flex w-2 h-2">
+          <span class="animate-ping absolute inline-flex w-full h-full rounded-full bg-orange-500 opacity-75"></span>
+          <span class="relative inline-flex w-2 h-2 rounded-full bg-orange-500"></span>
+        </span>
+        <span class="text-[10px] sm:text-xs uppercase tracking-[0.25em] text-white/70 font-medium">Auto-école · Alfortville 94140</span>
+      </div>
+
+      <!-- Main headline -->
+      <h1 class="reveal font-display font-bold text-[14vw] sm:text-[10vw] md:text-[8.5vw] lg:text-[7.5vw] xl:text-[120px] leading-[0.85] tracking-mega text-white">
+        Le permis B
+        <span class="block">
+          en
+          <span class="relative inline-block">
+            <span class="text-orange-500">accéléré</span>
+            <svg class="absolute -bottom-2 sm:-bottom-4 left-0 w-full" viewBox="0 0 300 12" fill="none">
+              <path d="M2 8.5C50 3.5 150 3 298 6.5" stroke="#ff6b00" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          .
+        </span>
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="reveal mt-10 sm:mt-12 max-w-2xl mx-auto text-base sm:text-lg md:text-xl text-white/60 leading-relaxed">
+        L'auto-école la mieux notée d'Alfortville. Permis B, conduite accompagnée et code en ligne — formés par des moniteurs d'élite, dans des véhicules récents.
+      </p>
+
+      <!-- CTA Group -->
+      <div class="reveal mt-12 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <!-- Primary CTA - Double bezel -->
+        <a href="#contact" class="group relative bg-orange-500/20 rounded-full p-1.5 hairline-orange spring magnetic hover:bg-orange-500/30">
+          <div class="bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-full pl-7 pr-2 py-3 flex items-center gap-3 spring inset-highlight">
+            <span class="font-medium text-sm sm:text-base">Réserver ma 1ʳᵉ heure</span>
+            <span class="w-9 h-9 rounded-full bg-ink-950/15 flex items-center justify-center group-hover:translate-x-1 group-hover:-translate-y-px group-hover:scale-105 spring">
+              <i class="ph-bold ph-arrow-up-right text-ink-950"></i>
+            </span>
+          </div>
+        </a>
+
+        <!-- Secondary CTA -->
+        <a href="tel:0153662287" class="group flex items-center gap-3 px-6 py-4 rounded-full hairline bg-white/[0.03] backdrop-blur-xl hover:bg-white/[0.06] spring magnetic">
+          <i class="ph-bold ph-phone text-orange-500"></i>
+          <span class="font-mono text-sm sm:text-base text-white">01 53 66 22 87</span>
+        </a>
+      </div>
+
+      <!-- Trust badge -->
+      <div class="reveal mt-16 inline-flex items-center gap-3 px-5 py-3 rounded-full bg-white/[0.03] hairline backdrop-blur-xl">
+        <div class="flex items-center gap-0.5">
+          <i class="ph-fill ph-star text-orange-500 text-sm"></i>
+          <i class="ph-fill ph-star text-orange-500 text-sm"></i>
+          <i class="ph-fill ph-star text-orange-500 text-sm"></i>
+          <i class="ph-fill ph-star text-orange-500 text-sm"></i>
+          <i class="ph-fill ph-star text-orange-500 text-sm"></i>
+        </div>
+        <span class="text-sm font-medium">5,0</span>
+        <span class="w-px h-4 bg-white/20"></span>
+        <span class="text-sm text-white/60">54 avis Google</span>
+        <span class="w-px h-4 bg-white/20"></span>
+        <span class="text-sm text-orange-500 font-medium">#1 Alfortville</span>
+      </div>
+    </div>
+
+    <!-- Scroll cue -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 hidden md:flex flex-col items-center gap-2 text-white/30">
+      <span class="text-[10px] uppercase tracking-[0.3em]">Scroll</span>
+      <div class="w-px h-12 bg-gradient-to-b from-orange-500 to-transparent"></div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TRUST MARQUEE -->
+  <!-- ============================================ -->
+  <section class="relative py-12 border-y border-white/5 bg-ink-900/50 overflow-hidden">
+    <div class="marquee-track animate-marquee">
+      <div class="flex items-center gap-16 px-8 shrink-0">
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-trophy text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">92% de réussite</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-users-three text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">+1 800 élèves formés</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-certificate text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Agrément préfectoral</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-car-profile text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Véhicules récents</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-credit-card text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Paiement en 4× sans frais</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+      </div>
+      <!-- Duplicate for seamless loop -->
+      <div class="flex items-center gap-16 px-8 shrink-0">
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-trophy text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">92% de réussite</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-users-three text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">+1 800 élèves formés</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-certificate text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Agrément préfectoral</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-car-profile text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Véhicules récents</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+        <div class="flex items-center gap-3 text-white/40">
+          <i class="ph ph-credit-card text-2xl text-orange-500"></i>
+          <span class="font-display font-medium text-xl whitespace-nowrap">Paiement en 4× sans frais</span>
+        </div>
+        <span class="text-orange-500 text-2xl">·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- SERVICES / FORFAITS - BENTO -->
+  <!-- ============================================ -->
+  <section id="services" class="relative py-24 sm:py-32 lg:py-40 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+
+      <div class="max-w-3xl mb-16 sm:mb-24">
+        <div class="reveal inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-orange-500/10 hairline-orange">
+          <span class="text-[10px] uppercase tracking-[0.25em] text-orange-500 font-medium">01 — Nos formations</span>
+        </div>
+        <h2 class="reveal font-display font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tightest leading-[0.9]">
+          Choisissez votre<br>
+          <span class="text-orange-500">parcours.</span>
+        </h2>
+        <p class="reveal mt-8 text-lg text-white/60 max-w-xl leading-relaxed">
+          Quatre formations conçues pour vous mener au permis avec le maximum de réussite et le minimum de stress.
+        </p>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-4 sm:gap-5">
+
+        <!-- Card 1: Permis B - Large -->
+        <div class="reveal md:col-span-7 md:row-span-2 bg-white/[0.03] hairline rounded-[2rem] p-2 spring inset-highlight group hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 sm:p-10 lg:p-14 h-full relative overflow-hidden">
+            <!-- Glow -->
+            <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-orange-500/20 blur-3xl"></div>
+            <div class="relative h-full flex flex-col">
+              <div class="flex items-start justify-between mb-12">
+                <div class="w-14 h-14 rounded-2xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-car text-orange-500 text-3xl"></i>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-orange-500 text-ink-950 text-[10px] font-bold uppercase tracking-wider">Best-seller</span>
+              </div>
+              <div class="mt-auto">
+                <h3 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl tracking-tightest leading-[0.9]">Permis B<br>Boîte manuelle</h3>
+                <p class="mt-6 text-white/50 text-base sm:text-lg max-w-md">Formation complète : 20h de conduite, code illimité en ligne, accompagnement à l'examen.</p>
+                <div class="mt-10 flex items-end justify-between gap-4 flex-wrap">
+                  <div>
+                    <span class="text-white/40 text-xs uppercase tracking-wider">À partir de</span>
+                    <div class="font-display font-bold text-5xl sm:text-6xl text-orange-500 ticker">1 290<span class="text-2xl ml-1">€</span></div>
+                  </div>
+                  <a href="#contact" class="group/btn flex items-center gap-2 px-5 py-3 rounded-full bg-white/5 hairline hover:bg-white/10 spring">
+                    <span class="text-sm font-medium">Voir le détail</span>
+                    <i class="ph-bold ph-arrow-right text-sm group-hover/btn:translate-x-1 spring"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2: Boîte Auto -->
+        <div class="reveal md:col-span-5 bg-white/[0.03] hairline rounded-[2rem] p-2 spring inset-highlight group hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10 h-full relative overflow-hidden">
+            <div class="flex items-start justify-between mb-8">
+              <div class="w-12 h-12 rounded-xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                <i class="ph ph-gear text-orange-500 text-2xl"></i>
+              </div>
+              <span class="text-[10px] text-white/40 uppercase tracking-wider">13h min.</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl tracking-tight leading-tight">Permis Boîte<br>Automatique</h3>
+            <p class="mt-3 text-white/50 text-sm">Permis en 13h minimum. Plus rapide, plus simple, plus économique.</p>
+            <div class="mt-8 flex items-end justify-between">
+              <div>
+                <span class="text-white/40 text-[10px] uppercase tracking-wider">Dès</span>
+                <div class="font-display font-bold text-3xl text-orange-500 ticker">990<span class="text-lg ml-1">€</span></div>
+              </div>
+              <i class="ph-bold ph-arrow-up-right text-white/40 text-xl group-hover:text-orange-500 group-hover:translate-x-1 group-hover:-translate-y-1 spring"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3: Conduite Accompagnée -->
+        <div class="reveal md:col-span-5 bg-white/[0.03] hairline rounded-[2rem] p-2 spring inset-highlight group hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10 h-full relative overflow-hidden">
+            <div class="flex items-start justify-between mb-8">
+              <div class="w-12 h-12 rounded-xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                <i class="ph ph-users text-orange-500 text-2xl"></i>
+              </div>
+              <span class="text-[10px] text-white/40 uppercase tracking-wider">Dès 15 ans</span>
+            </div>
+            <h3 class="font-display font-bold text-2xl sm:text-3xl tracking-tight leading-tight">Conduite<br>Accompagnée</h3>
+            <p class="mt-3 text-white/50 text-sm">AAC dès 15 ans. Le meilleur taux de réussite et une assurance moins chère.</p>
+            <div class="mt-8 flex items-end justify-between">
+              <div>
+                <span class="text-white/40 text-[10px] uppercase tracking-wider">Forfait</span>
+                <div class="font-display font-bold text-3xl text-orange-500 ticker">1 490<span class="text-lg ml-1">€</span></div>
+              </div>
+              <i class="ph-bold ph-arrow-up-right text-white/40 text-xl group-hover:text-orange-500 group-hover:translate-x-1 group-hover:-translate-y-1 spring"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4: Code en ligne - Wide -->
+        <div class="reveal md:col-span-12 bg-white/[0.03] hairline rounded-[2rem] p-2 spring inset-highlight group hover:bg-white/[0.05]">
+          <div class="bg-gradient-to-r from-ink-900 via-ink-900 to-orange-500/10 rounded-[calc(2rem-0.5rem)] p-8 sm:p-10 lg:p-12 relative overflow-hidden">
+            <div class="absolute -bottom-20 -right-20 w-80 h-80 rounded-full bg-orange-500/15 blur-3xl"></div>
+            <div class="relative grid md:grid-cols-2 gap-8 items-center">
+              <div>
+                <div class="flex items-center gap-3 mb-6">
+                  <div class="w-12 h-12 rounded-xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                    <i class="ph ph-monitor text-orange-500 text-2xl"></i>
+                  </div>
+                  <span class="text-[10px] uppercase tracking-[0.2em] text-orange-500 font-medium">Cours en ligne 24/7</span>
+                </div>
+                <h3 class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl tracking-tightest leading-[0.95]">Code de la route<br>illimité.</h3>
+                <p class="mt-4 text-white/60 text-base max-w-md">+2 000 questions, examens blancs, suivi personnalisé. Disponible sur ordinateur et mobile.</p>
+              </div>
+              <div class="flex flex-col sm:flex-row items-start md:items-center md:justify-end gap-6">
+                <div class="text-left md:text-right">
+                  <span class="text-white/40 text-xs uppercase tracking-wider">Forfait illimité</span>
+                  <div class="font-display font-bold text-5xl text-orange-500 ticker">29<span class="text-2xl ml-1">€</span></div>
+                  <span class="text-white/40 text-xs">/mois — sans engagement</span>
+                </div>
+                <a href="#contact" class="bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-full pl-6 pr-2 py-3 flex items-center gap-3 spring magnetic group/cta inset-highlight">
+                  <span class="font-medium text-sm">S'inscrire</span>
+                  <span class="w-8 h-8 rounded-full bg-ink-950/15 flex items-center justify-center group-hover/cta:translate-x-0.5 group-hover/cta:-translate-y-px spring">
+                    <i class="ph-bold ph-arrow-up-right text-ink-950 text-sm"></i>
+                  </span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- STATS SECTION -->
+  <!-- ============================================ -->
+  <section id="stats" class="relative py-24 sm:py-32 lg:py-40 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute inset-0">
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] rounded-full bg-orange-500/8 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+        <div class="reveal inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-orange-500/10 hairline-orange">
+          <span class="text-[10px] uppercase tracking-[0.25em] text-orange-500 font-medium">02 — Notre impact</span>
+        </div>
+        <h2 class="reveal font-display font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tightest leading-[0.9]">
+          Les chiffres<br>parlent.
+        </h2>
+      </div>
+
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
+
+        <!-- Stat 1 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8 lg:p-10 h-full">
+            <div class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-orange-500 ticker leading-none" data-counter="92">0</div>
+            <div class="mt-2 text-2xl sm:text-3xl text-orange-500 font-display font-bold">%</div>
+            <div class="mt-6 pt-6 border-t border-white/5">
+              <p class="text-white/80 font-medium">Taux de réussite</p>
+              <p class="text-white/40 text-sm mt-1">au permis B en 1ʳᵉ présentation</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat 2 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8 lg:p-10 h-full">
+            <div class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-orange-500 ticker leading-none flex items-baseline">
+              <span data-counter="1800">0</span><span>+</span>
+            </div>
+            <div class="mt-6 pt-6 border-t border-white/5">
+              <p class="text-white/80 font-medium">Élèves formés</p>
+              <p class="text-white/40 text-sm mt-1">depuis notre ouverture</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat 3 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8 lg:p-10 h-full">
+            <div class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-orange-500 ticker leading-none flex items-baseline">
+              <span data-counter="5">0</span><span class="text-3xl ml-2">,0</span>
+            </div>
+            <div class="flex gap-0.5 mt-3">
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+            </div>
+            <div class="mt-6 pt-6 border-t border-white/5">
+              <p class="text-white/80 font-medium">Note Google</p>
+              <p class="text-white/40 text-sm mt-1">sur 54 avis vérifiés</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Stat 4 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8 lg:p-10 h-full">
+            <div class="font-display font-bold text-5xl sm:text-6xl lg:text-7xl text-orange-500 ticker leading-none flex items-baseline">
+              <span data-counter="13">0</span><span class="text-3xl ml-2">h</span>
+            </div>
+            <div class="mt-6 pt-6 border-t border-white/5">
+              <p class="text-white/80 font-medium">Délai moyen</p>
+              <p class="text-white/40 text-sm mt-1">avant 1ʳᵉ heure de conduite</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- POURQUOI NOUS - Z AXIS CASCADE -->
+  <!-- ============================================ -->
+  <section class="relative py-24 sm:py-32 lg:py-40 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid lg:grid-cols-2 gap-16 lg:gap-24 items-start">
+
+        <!-- Left: Headline -->
+        <div class="lg:sticky lg:top-32">
+          <div class="reveal inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-orange-500/10 hairline-orange">
+            <span class="text-[10px] uppercase tracking-[0.25em] text-orange-500 font-medium">03 — Pourquoi nous</span>
+          </div>
+          <h2 class="reveal font-display font-bold text-5xl sm:text-6xl md:text-7xl tracking-tightest leading-[0.9]">
+            Pas une auto-école.<br>
+            <span class="text-orange-500">Une équipe d'élite.</span>
+          </h2>
+          <p class="reveal mt-8 text-lg text-white/60 max-w-md leading-relaxed">
+            Chez Drive Hours 94, on ne forme pas des conducteurs. On forme des automobilistes qui durent.
+          </p>
+
+          <div class="reveal mt-12 flex items-center gap-4">
+            <a href="#contact" class="group bg-orange-500/20 rounded-full p-1.5 hairline-orange spring magnetic hover:bg-orange-500/30">
+              <div class="bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-full pl-6 pr-2 py-3 flex items-center gap-3 spring inset-highlight">
+                <span class="font-medium text-sm">Parler à un conseiller</span>
+                <span class="w-8 h-8 rounded-full bg-ink-950/15 flex items-center justify-center group-hover:translate-x-1 spring">
+                  <i class="ph-bold ph-arrow-right text-ink-950 text-sm"></i>
+                </span>
+              </div>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right: Cards stack -->
+        <div class="space-y-5">
+
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:translate-x-2">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10">
+              <div class="flex items-start gap-5">
+                <div class="shrink-0 w-14 h-14 rounded-2xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-graduation-cap text-orange-500 text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-2xl tracking-tight">Moniteurs diplômés d'État</h3>
+                  <p class="mt-3 text-white/60 leading-relaxed">Tous nos enseignants sont titulaires du BEPECASER. Patient, pédagogue et passionné — c'est non négociable.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:translate-x-2">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10">
+              <div class="flex items-start gap-5">
+                <div class="shrink-0 w-14 h-14 rounded-2xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-calendar-check text-orange-500 text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-2xl tracking-tight">Réservation flexible</h3>
+                  <p class="mt-3 text-white/60 leading-relaxed">Choisissez vos créneaux en ligne, 7j/7. Modifiable jusqu'à 24h avant. Zéro contrainte, zéro stress.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:translate-x-2">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10">
+              <div class="flex items-start gap-5">
+                <div class="shrink-0 w-14 h-14 rounded-2xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-shield-check text-orange-500 text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-2xl tracking-tight">Aucun frais caché</h3>
+                  <p class="mt-3 text-white/60 leading-relaxed">Le prix annoncé est le prix payé. Présentation à l'examen, livret, code en ligne — tout est inclus.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:translate-x-2">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 lg:p-10">
+              <div class="flex items-start gap-5">
+                <div class="shrink-0 w-14 h-14 rounded-2xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-wallet text-orange-500 text-2xl"></i>
+                </div>
+                <div>
+                  <h3 class="font-display font-bold text-2xl tracking-tight">Paiement en 4× sans frais</h3>
+                  <p class="mt-3 text-white/60 leading-relaxed">Étalez votre formation sans surcoût. Compatible CPF — votre permis peut être 100% financé.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- TÉMOIGNAGES -->
+  <!-- ============================================ -->
+  <section id="avis" class="relative py-24 sm:py-32 lg:py-40 px-4 sm:px-6 overflow-hidden">
+    <div class="absolute inset-0">
+      <div class="absolute top-0 right-1/4 w-96 h-96 rounded-full bg-orange-500/10 blur-3xl"></div>
+    </div>
+
+    <div class="relative max-w-7xl mx-auto">
+      <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-8 mb-16 sm:mb-20">
+        <div>
+          <div class="reveal inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-orange-500/10 hairline-orange">
+            <span class="text-[10px] uppercase tracking-[0.25em] text-orange-500 font-medium">04 — Témoignages</span>
+          </div>
+          <h2 class="reveal font-display font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tightest leading-[0.9]">
+            Ils ont eu<br>
+            <span class="text-orange-500">leur permis.</span>
+          </h2>
+        </div>
+        <div class="reveal flex items-center gap-3 px-5 py-3 rounded-full bg-white/[0.03] hairline backdrop-blur-xl">
+          <div class="flex items-center gap-0.5">
+            <i class="ph-fill ph-star text-orange-500"></i>
+            <i class="ph-fill ph-star text-orange-500"></i>
+            <i class="ph-fill ph-star text-orange-500"></i>
+            <i class="ph-fill ph-star text-orange-500"></i>
+            <i class="ph-fill ph-star text-orange-500"></i>
+          </div>
+          <span class="font-mono text-sm">5,0 / 5</span>
+          <span class="w-px h-4 bg-white/20"></span>
+          <span class="text-sm text-white/60">54 avis Google</span>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
+
+        <!-- Review 1 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 h-full flex flex-col">
+            <div class="flex gap-0.5 mb-6">
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+            </div>
+            <p class="text-white/80 leading-relaxed text-base flex-grow">"Auto-école au top ! J'ai eu mon permis du premier coup grâce à Karim, super pédagogue. Les véhicules sont nickel et l'ambiance est familiale."</p>
+            <div class="mt-8 pt-6 border-t border-white/5 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-gradient-to-br from-orange-500 to-orange-700 flex items-center justify-center font-display font-bold text-ink-950">S</div>
+              <div>
+                <div class="font-medium text-sm">Sarah M.</div>
+                <div class="text-xs text-white/40">Permis B · Janvier 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 h-full flex flex-col">
+            <div class="flex gap-0.5 mb-6">
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+            </div>
+            <p class="text-white/80 leading-relaxed text-base flex-grow">"Je recommande à 1000% ! Équipe vraiment à l'écoute, pas d'arnaque sur les heures, planning flexible. J'ai pu réserver tous mes cours en ligne, c'est ultra pratique."</p>
+            <div class="mt-8 pt-6 border-t border-white/5 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-gradient-to-br from-orange-400 to-orange-600 flex items-center justify-center font-display font-bold text-ink-950">A</div>
+              <div>
+                <div class="font-medium text-sm">Anthony L.</div>
+                <div class="text-xs text-white/40">Conduite Accompagnée · Mars 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 h-full flex flex-col">
+            <div class="flex gap-0.5 mb-6">
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+              <i class="ph-fill ph-star text-orange-500"></i>
+            </div>
+            <p class="text-white/80 leading-relaxed text-base flex-grow">"La meilleure auto-école d'Alfortville sans hésiter. Moniteurs patients, voitures récentes, et surtout des résultats. Mon frère et moi avons eu le permis ici, je conseille à fond."</p>
+            <div class="mt-8 pt-6 border-t border-white/5 flex items-center gap-3">
+              <div class="w-11 h-11 rounded-full bg-gradient-to-br from-orange-500 to-orange-800 flex items-center justify-center font-display font-bold text-ink-950">M</div>
+              <div>
+                <div class="font-medium text-sm">Mehdi K.</div>
+                <div class="text-xs text-white/40">Permis B · Février 2026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CTA BANNER -->
+  <!-- ============================================ -->
+  <section class="relative py-16 sm:py-24 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="reveal bg-white/[0.03] hairline-orange rounded-[2.5rem] p-2 inset-highlight">
+        <div class="relative bg-gradient-to-br from-ink-900 via-ink-900 to-orange-500/20 rounded-[calc(2.5rem-0.5rem)] p-8 sm:p-12 lg:p-16 overflow-hidden">
+          <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-orange-500/30 blur-3xl"></div>
+          <div class="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-orange-600/20 blur-3xl"></div>
+
+          <div class="relative grid lg:grid-cols-2 gap-12 items-center">
+            <div>
+              <div class="inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-white/10 hairline">
+                <i class="ph-fill ph-fire text-orange-500"></i>
+                <span class="text-[10px] uppercase tracking-[0.25em] text-white/80 font-medium">Offre du moment</span>
+              </div>
+              <h2 class="font-display font-bold text-4xl sm:text-5xl md:text-6xl tracking-tightest leading-[0.9]">
+                Votre 1ʳᵉ heure<br>
+                <span class="text-orange-500">à 19€.</span>
+              </h2>
+              <p class="mt-6 text-white/60 text-lg max-w-md">Testez notre méthode sans engagement. Si vous n'êtes pas convaincu, on vous rembourse.</p>
+            </div>
+
+            <div class="flex flex-col gap-4">
+              <a href="tel:0153662287" class="group bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-2xl p-5 sm:p-6 spring magnetic inset-highlight">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider opacity-70">Appelez maintenant</div>
+                    <div class="font-display font-bold text-2xl sm:text-3xl mt-1 font-mono">01 53 66 22 87</div>
+                  </div>
+                  <div class="w-12 h-12 rounded-full bg-ink-950/15 flex items-center justify-center group-hover:translate-x-1 spring">
+                    <i class="ph-bold ph-phone text-xl"></i>
+                  </div>
+                </div>
+              </a>
+              <a href="#contact" class="group bg-white/[0.03] hover:bg-white/[0.06] hairline rounded-2xl p-5 sm:p-6 spring magnetic backdrop-blur-xl">
+                <div class="flex items-center justify-between">
+                  <div>
+                    <div class="text-xs uppercase tracking-wider text-white/40">Réserver en ligne</div>
+                    <div class="font-display font-bold text-xl sm:text-2xl mt-1">Formulaire express</div>
+                  </div>
+                  <div class="w-12 h-12 rounded-full bg-white/5 flex items-center justify-center group-hover:translate-x-1 spring">
+                    <i class="ph-bold ph-arrow-right text-xl text-orange-500"></i>
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- CONTACT + MAP -->
+  <!-- ============================================ -->
+  <section id="contact" class="relative py-24 sm:py-32 lg:py-40 px-4 sm:px-6">
+    <div class="max-w-7xl mx-auto">
+      <div class="text-center max-w-3xl mx-auto mb-16 sm:mb-24">
+        <div class="reveal inline-flex items-center gap-2 px-3 py-1 mb-6 rounded-full bg-orange-500/10 hairline-orange">
+          <span class="text-[10px] uppercase tracking-[0.25em] text-orange-500 font-medium">05 — Nous trouver</span>
+        </div>
+        <h2 class="reveal font-display font-bold text-5xl sm:text-6xl md:text-7xl lg:text-8xl tracking-tightest leading-[0.9]">
+          Passez<br>
+          <span class="text-orange-500">à l'agence.</span>
+        </h2>
+      </div>
+
+      <div class="grid lg:grid-cols-5 gap-5">
+
+        <!-- Form -->
+        <div class="reveal lg:col-span-3 bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight">
+          <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-8 sm:p-10 lg:p-12">
+            <h3 class="font-display font-bold text-3xl tracking-tight">Réservez en 30 secondes</h3>
+            <p class="mt-3 text-white/50">On vous rappelle dans l'heure pour confirmer.</p>
+
+            <form class="mt-10 space-y-5" onsubmit="event.preventDefault(); alert('Merci ! Nous vous rappelons sous peu.');">
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div>
+                  <label class="text-xs uppercase tracking-wider text-white/40 mb-2 block">Prénom</label>
+                  <input type="text" required class="w-full bg-white/[0.03] hairline rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-orange-500/50 focus:bg-white/[0.05] spring" placeholder="Marie">
+                </div>
+                <div>
+                  <label class="text-xs uppercase tracking-wider text-white/40 mb-2 block">Nom</label>
+                  <input type="text" required class="w-full bg-white/[0.03] hairline rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-orange-500/50 focus:bg-white/[0.05] spring" placeholder="Dupont">
+                </div>
+              </div>
+
+              <div>
+                <label class="text-xs uppercase tracking-wider text-white/40 mb-2 block">Téléphone</label>
+                <input type="tel" required class="w-full bg-white/[0.03] hairline rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-orange-500/50 focus:bg-white/[0.05] spring font-mono" placeholder="06 12 34 56 78">
+              </div>
+
+              <div>
+                <label class="text-xs uppercase tracking-wider text-white/40 mb-2 block">Formation souhaitée</label>
+                <select required class="w-full bg-white/[0.03] hairline rounded-2xl px-5 py-4 text-white focus:outline-none focus:border-orange-500/50 focus:bg-white/[0.05] spring appearance-none cursor-pointer">
+                  <option class="bg-ink-900">Permis B — Boîte manuelle</option>
+                  <option class="bg-ink-900">Permis B — Boîte automatique</option>
+                  <option class="bg-ink-900">Conduite accompagnée (AAC)</option>
+                  <option class="bg-ink-900">Code de la route uniquement</option>
+                  <option class="bg-ink-900">Stage de récupération de points</option>
+                  <option class="bg-ink-900">Je ne sais pas encore</option>
+                </select>
+              </div>
+
+              <div>
+                <label class="text-xs uppercase tracking-wider text-white/40 mb-2 block">Message <span class="opacity-50">(optionnel)</span></label>
+                <textarea rows="3" class="w-full bg-white/[0.03] hairline rounded-2xl px-5 py-4 text-white placeholder-white/30 focus:outline-none focus:border-orange-500/50 focus:bg-white/[0.05] spring resize-none" placeholder="Disponibilités, questions..."></textarea>
+              </div>
+
+              <button type="submit" class="group w-full bg-orange-500/20 rounded-full p-1.5 hairline-orange spring magnetic hover:bg-orange-500/30">
+                <div class="bg-orange-500 hover:bg-orange-400 text-ink-950 rounded-full px-6 py-4 flex items-center justify-center gap-3 spring inset-highlight">
+                  <span class="font-medium">Recevoir mon devis personnalisé</span>
+                  <span class="w-8 h-8 rounded-full bg-ink-950/15 flex items-center justify-center group-hover:translate-x-1 spring">
+                    <i class="ph-bold ph-arrow-right text-sm"></i>
+                  </span>
+                </div>
+              </button>
+
+              <p class="text-xs text-white/40 text-center">En soumettant ce formulaire, vous acceptez d'être contacté par Drive Hours 94. Aucune donnée n'est partagée.</p>
+            </form>
+          </div>
+        </div>
+
+        <!-- Info card stack -->
+        <div class="lg:col-span-2 space-y-5">
+
+          <!-- Address -->
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8">
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-12 h-12 rounded-xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-map-pin text-orange-500 text-xl"></i>
+                </div>
+                <div>
+                  <div class="text-xs uppercase tracking-wider text-white/40 mb-1">Adresse</div>
+                  <p class="font-display font-bold text-xl leading-tight">29 rue Étienne Dolet</p>
+                  <p class="text-white/60 mt-1">94140 Alfortville</p>
+                  <a href="https://maps.google.com/?q=29+rue+Etienne+Dolet+94140+Alfortville" target="_blank" rel="noopener" class="inline-flex items-center gap-1 mt-3 text-orange-500 text-sm hover:gap-2 spring">
+                    Itinéraire <i class="ph-bold ph-arrow-up-right text-xs"></i>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Hours -->
+          <div class="reveal bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight spring hover:bg-white/[0.05]">
+            <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8">
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-12 h-12 rounded-xl bg-orange-500/10 hairline-orange flex items-center justify-center">
+                  <i class="ph ph-clock text-orange-500 text-xl"></i>
+                </div>
+                <div class="flex-grow">
+                  <div class="text-xs uppercase tracking-wider text-white/40 mb-1">Horaires</div>
+                  <p class="font-display font-bold text-xl leading-tight">Lun — Sam</p>
+                  <p class="text-white/60 mt-1 font-mono">14:00 — 19:00</p>
+                  <div class="inline-flex items-center gap-2 mt-3 px-3 py-1 rounded-full bg-orange-500/10 hairline-orange">
+                    <span class="relative flex w-2 h-2">
+                      <span class="animate-ping absolute inline-flex w-full h-full rounded-full bg-orange-500 opacity-75"></span>
+                      <span class="relative inline-flex w-2 h-2 rounded-full bg-orange-500"></span>
+                    </span>
+                    <span class="text-xs text-orange-500">Ouvert aujourd'hui</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phone -->
+          <a href="tel:0153662287" class="reveal block bg-orange-500 rounded-[2rem] p-2 inset-highlight spring hover:bg-orange-400 magnetic group">
+            <div class="bg-ink-950 rounded-[calc(2rem-0.5rem)] p-6 sm:p-8">
+              <div class="flex items-start gap-4">
+                <div class="shrink-0 w-12 h-12 rounded-xl bg-orange-500 flex items-center justify-center">
+                  <i class="ph-fill ph-phone-call text-ink-950 text-xl"></i>
+                </div>
+                <div class="flex-grow">
+                  <div class="text-xs uppercase tracking-wider text-orange-500 mb-1">Appelez maintenant</div>
+                  <p class="font-display font-bold text-2xl leading-tight font-mono group-hover:text-orange-500 spring">01 53 66 22 87</p>
+                  <p class="text-white/40 text-sm mt-1">Réponse immédiate</p>
+                </div>
+                <i class="ph-bold ph-arrow-up-right text-orange-500 text-xl group-hover:translate-x-1 group-hover:-translate-y-1 spring"></i>
+              </div>
+            </div>
+          </a>
+
+        </div>
+      </div>
+
+      <!-- Map -->
+      <div class="reveal mt-5 bg-white/[0.03] hairline rounded-[2rem] p-2 inset-highlight">
+        <div class="bg-ink-900 rounded-[calc(2rem-0.5rem)] overflow-hidden">
+          <iframe
+            src="https://maps.google.com/maps?q=29%20Rue%20Etienne%20Dolet%2094140%20Alfortville&t=&z=16&ie=UTF8&iwloc=&output=embed"
+            class="w-full h-[400px] sm:h-[500px]"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Drive Hours 94 — 29 rue Étienne Dolet, 94140 Alfortville">
+          </iframe>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================ -->
+  <!-- FOOTER -->
+  <!-- ============================================ -->
+  <footer class="relative pt-24 pb-12 px-4 sm:px-6 border-t border-white/5">
+    <div class="max-w-7xl mx-auto">
+
+      <!-- Mega logo -->
+      <div class="mb-16 sm:mb-24">
+        <h2 class="font-display font-bold text-[18vw] sm:text-[14vw] lg:text-[12rem] leading-[0.85] tracking-mega text-white/[0.04]">
+          DRIVE HOURS<br><span class="text-orange-500/[0.08]">94</span>
+        </h2>
+      </div>
+
+      <div class="grid md:grid-cols-4 gap-12 mb-16">
+
+        <div class="md:col-span-1">
+          <div class="flex items-center gap-3 mb-6">
+            <div class="w-10 h-10 rounded-full bg-orange-500 flex items-center justify-center">
+              <i class="ph ph-steering-wheel text-ink-950 text-xl"></i>
+            </div>
+            <span class="font-display font-bold text-lg">Drive Hours <span class="text-orange-500">94</span></span>
+          </div>
+          <p class="text-white/40 text-sm leading-relaxed">L'auto-école d'élite à Alfortville. Permis B, conduite accompagnée et code en ligne depuis 2018.</p>
+        </div>
+
+        <div>
+          <div class="text-xs uppercase tracking-wider text-orange-500 mb-4 font-medium">Formations</div>
+          <ul class="space-y-3 text-white/60 text-sm">
+            <li><a href="#services" class="hover:text-white spring">Permis B — Manuel</a></li>
+            <li><a href="#services" class="hover:text-white spring">Permis B — Auto</a></li>
+            <li><a href="#services" class="hover:text-white spring">Conduite accompagnée</a></li>
+            <li><a href="#services" class="hover:text-white spring">Code de la route</a></li>
+            <li><a href="#services" class="hover:text-white spring">Stage récup. points</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="text-xs uppercase tracking-wider text-orange-500 mb-4 font-medium">Auto-école</div>
+          <ul class="space-y-3 text-white/60 text-sm">
+            <li><a href="#stats" class="hover:text-white spring">Notre méthode</a></li>
+            <li><a href="#avis" class="hover:text-white spring">Avis clients</a></li>
+            <li><a href="#contact" class="hover:text-white spring">Tarifs & devis</a></li>
+            <li><a href="#contact" class="hover:text-white spring">Nous contacter</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="text-xs uppercase tracking-wider text-orange-500 mb-4 font-medium">Coordonnées</div>
+          <ul class="space-y-3 text-white/60 text-sm">
+            <li class="flex items-start gap-2"><i class="ph ph-map-pin mt-0.5 text-orange-500"></i><span>29 rue Étienne Dolet<br>94140 Alfortville</span></li>
+            <li class="flex items-center gap-2"><i class="ph ph-phone text-orange-500"></i><a href="tel:0153662287" class="font-mono hover:text-white spring">01 53 66 22 87</a></li>
+            <li class="flex items-center gap-2"><i class="ph ph-clock text-orange-500"></i><span class="font-mono">14:00 — 19:00</span></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row gap-4 justify-between items-center text-xs text-white/30">
+        <p>© 2026 Drive Hours 94 — Auto-école agréée. Tous droits réservés.</p>
+        <div class="flex items-center gap-6">
+          <a href="#" class="hover:text-white spring">Mentions légales</a>
+          <a href="#" class="hover:text-white spring">CGV</a>
+          <a href="#" class="hover:text-white spring">Confidentialité</a>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- ============================================ -->
+  <!-- JAVASCRIPT -->
+  <!-- ============================================ -->
+  <script>
+    // === SCROLL REVEAL ANIMATIONS ===
+    const reveals = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
+
+    reveals.forEach((el) => revealObserver.observe(el));
+
+    // === COUNTER ANIMATION ===
+    const counters = document.querySelectorAll('[data-counter]');
+    const counterObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          const el = entry.target;
+          const target = parseInt(el.dataset.counter);
+          const duration = 2000;
+          const start = performance.now();
+
+          const animate = (now) => {
+            const elapsed = now - start;
+            const progress = Math.min(elapsed / duration, 1);
+            // ease-out cubic
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = Math.round(target * eased);
+            el.textContent = current.toLocaleString('fr-FR');
+
+            if (progress < 1) requestAnimationFrame(animate);
+          };
+
+          requestAnimationFrame(animate);
+          counterObserver.unobserve(el);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    counters.forEach((el) => counterObserver.observe(el));
+
+    // === MOBILE MENU ===
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuLinks = mobileMenu.querySelectorAll('a[href^="#"]');
+
+    const toggleMenu = () => {
+      hamburger.classList.toggle('active');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    };
+
+    hamburger.addEventListener('click', toggleMenu);
+    menuLinks.forEach((link) => link.addEventListener('click', toggleMenu));
+
+    // === SMOOTH SCROLL OFFSET FOR FIXED NAV ===
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+      anchor.addEventListener('click', function (e) {
+        const href = this.getAttribute('href');
+        if (href === '#' || href.length < 2) return;
+        const target = document.querySelector(href);
+        if (target) {
+          e.preventDefault();
+          const top = target.getBoundingClientRect().top + window.pageYOffset - 100;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
